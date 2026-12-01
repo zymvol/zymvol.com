@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- This sitemap was dynamically generated on December 1, 2026 at 9:10 am by All in One SEO v4.8.7 - the original SEO plugin for WordPress. -->
+<!-- This sitemap was dynamically generated on December 1, 2026 at 11:16 am by All in One SEO v4.8.7 - the original SEO plugin for WordPress. -->
 
 <?xml-stylesheet type="text/xsl" href="https://zymvol.com/main-sitemap.xsl"?>
 <urlset
@@ -8,10 +8,224 @@
 	xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
 >
 	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-inversores-silueta/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:59:45+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-inversores-silueta.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-premio-innovation-radar-2023/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:49:25+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-premio-innovation-radar-2023.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-premio-women-innovators-2020/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:49:25+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-premio-women-innovators-2020.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-at-a-glance-silueta/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:49:24+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-at-a-glance-silueta.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-contacto-motivo/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:49:22+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-contacto-motivo.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-inversor-ubermorgen/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:49:21+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-inversor-ubermorgen.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-inversor-masia/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:48:24+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-inversor-masia.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-inversor-faber/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:48:23+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-inversor-faber.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-inversor-elaia/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:48:21+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-inversor-elaia.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-inversor-adara-ventures/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:48:20+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-inversor-adara-ventures.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-cliente-syensqo/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:48:19+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-cliente-syensqo.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-cliente-sanofi/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:47:22+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-cliente-sanofi.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-inversor-shilling/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:46:35+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-inversor-shilling.png]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-cliente-rubi/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:46:26+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-cliente-rubi.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-cliente-olon/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:45:29+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-cliente-olon.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-cliente-michelin/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:45:28+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-cliente-michelin.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-cliente-medichem/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:45:27+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-cliente-medichem.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-cliente-boehringer-ingelheim/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:44:30+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-cliente-boehringer-ingelheim.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-cliente-axplora/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:44:29+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-cliente-axplora.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-cliente-adm/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:43:32+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/zymvol-cliente-adm.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/copy-of-zymvol-brand-white-rgb-1/]]></loc>
+		<lastmod><![CDATA[2026-12-01T10:29:35+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/Copy-of-zymvol-brand-white-rgb-1.svg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
 		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-social-preview-1200x630/]]></loc>
 		<lastmod><![CDATA[2026-12-01T09:07:07+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/12/Zymvol-Social-preview-1200x630-1.webp]]>			</image:loc>
+		</image:image>
 	</url>
 	<url>
 		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-hero-olas-e-isotipo-2/]]></loc>
