@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- This sitemap was dynamically generated on November 20, 2026 at 11:18 am by All in One SEO v4.8.7 - the original SEO plugin for WordPress. -->
+<!-- This sitemap was dynamically generated on December 1, 2026 at 9:10 am by All in One SEO v4.8.7 - the original SEO plugin for WordPress. -->
 
 <?xml-stylesheet type="text/xsl" href="https://zymvol.com/main-sitemap.xsl"?>
 <urlset
@@ -8,13 +8,71 @@
 	xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
 >
 	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-social-preview-1200x630/]]></loc>
+		<lastmod><![CDATA[2026-12-01T09:07:07+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-hero-olas-e-isotipo-2/]]></loc>
+		<lastmod><![CDATA[2026-12-01T08:33:28+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/zymvol-hero-olas-e-isotipo/]]></loc>
+		<lastmod><![CDATA[2026-12-01T08:32:12+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/greyscale_9001/]]></loc>
+		<lastmod><![CDATA[2026-11-27T16:09:04+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/11/greyscale_9001.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/iso_iec_27001_rgb_greyscale/]]></loc>
+		<lastmod><![CDATA[2026-11-27T16:07:25+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/11/ISO_IEC_27001_RGB_greyscale.png]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/27001_greyscale-1-1/]]></loc>
+		<lastmod><![CDATA[2026-11-27T16:03:00+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/11/27001_greyscale-1-1.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://zymvol.com/about/investors/iso_9001-2-1/]]></loc>
+		<lastmod><![CDATA[2026-11-27T16:03:00+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/11/ISO_9001-2-1.webp]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
 		<loc><![CDATA[https://zymvol.com/knowledge-hub/whitepaper-feasibility-engine-our-secret-to-evaluating-enzymatic-routes-before-entering-the-lab/whitepaper_feasibilityengine/]]></loc>
 		<lastmod><![CDATA[2026-11-20T11:15:19+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[https://zymvol.com/wp-content/uploads/2026/06/Whitepaper_FeasibilityEngine.png]]>			</image:loc>
+				<![CDATA[https://zymvol.com/wp-content/uploads/2026/06/Whitepaper_FeasibilityEngine.webp]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
